@@ -1,0 +1,22 @@
+info:
+  name: register
+  type: http
+
+http:
+  method: POST
+  url: http://localhost:5000/api/register
+  body:
+    type: json
+    data: |-
+      {
+        "username": "Douaa",
+        "email": "douaa@gmail.com",
+        "password": "123456"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
